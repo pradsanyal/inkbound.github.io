@@ -1,0 +1,17 @@
+title: Inkbound
+description: A literary journal of thoughts, prose, and reviews.
+baseurl: ""
+url: "https://inkbound.github.io"
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+author:
+  name: Prad Sanyal
+  email: your-email@example.com
+
+# Minima theme options
+show_excerpts: true
+minima:
+  skin: classic
